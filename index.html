@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아기쉼터 개인정보처리방침</title>
+<style>
+  :root{
+    --ink:#2F2A26; --sub:#6B5C53; --line:#EADFD6; --bg:#FFF9F4;
+    --peach:#FFB894; --peach-deep:#C4552A; --peach-bg:#FFE9DC;
+    --mint-bg:#E7F6EE; --mint-ink:#1F7A52;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#F4EDE7; --sub:#C9B9AE; --line:#43372F; --bg:#201A16;
+           --peach:#E8966E; --peach-deep:#FFC9AC; --peach-bg:#3A2A21;
+           --mint-bg:#1E3229; --mint-ink:#7FD9AE; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;
+    font-size:15px; line-height:1.75; letter-spacing:-0.01em;
+    word-break:keep-all; overflow-wrap:anywhere;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:28px 20px 72px}
+  header.top{display:flex; align-items:center; gap:12px; padding:18px 20px 6px; max-width:760px; margin:0 auto}
+  .logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(160deg,#FFE7D8,#FFC8A9);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+  .logo svg{width:30px;height:30px}
+  .who{font-weight:800; font-size:17px; letter-spacing:-.02em}
+  .who small{display:block; font-weight:600; font-size:12px; color:var(--sub); letter-spacing:0}
+  h1{font-size:24px; line-height:1.35; margin:22px 0 6px; letter-spacing:-.03em}
+  .lead{color:var(--sub); margin:0 0 18px; font-size:14px}
+  .meta{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 26px}
+  .chip{font-size:12px; font-weight:700; color:var(--peach-deep); background:var(--peach-bg); border-radius:999px; padding:4px 10px}
+  nav.toc{border:1px solid var(--line); border-radius:16px; padding:14px 16px; margin:0 0 28px; background:linear-gradient(180deg,rgba(255,255,255,.35),transparent)}
+  nav.toc b{font-size:13px; color:var(--sub); display:block; margin-bottom:6px}
+  nav.toc ol{margin:0; padding-left:18px; font-size:13.5px; color:var(--sub)}
+  nav.toc a{color:inherit; text-decoration:none}
+  nav.toc a:hover{text-decoration:underline}
+  section{margin:0 0 26px; scroll-margin-top:16px}
+  h2{font-size:17px; margin:0 0 10px; letter-spacing:-.02em; display:flex; gap:8px; align-items:baseline}
+  h2 .n{font-size:12px; font-weight:800; color:var(--peach-deep); background:var(--peach-bg); border-radius:8px; padding:2px 7px; flex:0 0 auto}
+  h3{font-size:14.5px; margin:16px 0 6px}
+  p{margin:0 0 10px}
+  ul,ol{margin:0 0 10px; padding-left:20px}
+  li{margin:0 0 5px}
+  table{width:100%; border-collapse:collapse; margin:8px 0 14px; font-size:13.5px}
+  th,td{border:1px solid var(--line); padding:8px 9px; text-align:left; vertical-align:top}
+  th{background:var(--peach-bg); font-weight:800; white-space:nowrap}
+  .box{border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin:10px 0 14px; background:rgba(255,255,255,.4)}
+  .box.good{border-color:transparent; background:var(--mint-bg); color:var(--mint-ink)}
+  .fine{font-size:12.5px; color:var(--sub)}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px}
+  a{color:var(--peach-deep)}
+  footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font-size:12.5px; color:var(--sub)}
+  .print{position:fixed; right:14px; bottom:14px; border:1px solid var(--line); background:var(--bg); color:var(--sub); border-radius:999px; padding:8px 12px; font:inherit; font-size:12px; cursor:pointer}
+  @media print{ .print,nav.toc{display:none} body{background:#fff;color:#000} .wrap{padding:0} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="0 0 64 64" fill="none">
+      <path d="M18 42c-6.1 0-11-4.5-11-10s4.9-10 11-10c1.3-5.1 6-9 11.7-9 6.5 0 11.9 4.9 12.9 11.2C48.8 25 54 29.4 54 35c0 6.1-5.3 11-11.8 11H18Z" fill="#fff" stroke="#C4552A" stroke-width="2.4" stroke-linejoin="round"/>
+      <ellipse cx="27" cy="35" rx="2.4" ry="2.8" fill="#C4552A"/>
+      <ellipse cx="37" cy="35" rx="2.4" ry="2.8" fill="#C4552A"/>
+      <path d="M27 41c1.9 2.1 7.1 2.1 9 0" stroke="#C4552A" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="20" cy="39" r="2.4" fill="#FFC9AC"/>
+      <circle cx="44" cy="39" r="2.4" fill="#FFC9AC"/>
+    </svg>
+  </div>
+  <div class="who">아기쉼터 <small>수유실·기저귀 갈이대 찾기 · Android</small></div>
+</header>
+
+<div class="wrap">
+  <h1>아기쉼터 개인정보처리방침</h1>
+  <p class="lead">아기쉼터(이하 “앱”)를 이용해 주셔서 감사합니다. 이 방침은 운영자가 무엇을 받지 않는지, 어떤 정보가 기기 안에서만 쓰이는지, 광고 서비스를 통해 어떤 정보가 처리되는지를 있는 그대로 알려 드립니다.</p>
+  <div class="meta">
+    <span class="chip">시행일 2026년 12월 8일</span>
+    <span class="chip">운영자 신정연</span>
+    <span class="chip">운영자 서버 없음</span>
+  </div>
+
+  <nav class="toc" aria-label="목차">
+    <b>차례</b>
+    <ol>
+      <li><a href="#s1">총칙 및 운영자</a></li>
+      <li><a href="#s2">처리 목적</a></li>
+      <li><a href="#s3">처리하는 정보의 항목과 방법</a></li>
+      <li><a href="#s4">보유 기간과 파기 절차·방법</a></li>
+      <li><a href="#s5">제3자 제공 및 처리위탁</a></li>
+      <li><a href="#s6">광고 SDK 정보의 처리 국가</a></li>
+      <li><a href="#s7">광고(행태정보)와 맞춤형 광고 거부</a></li>
+      <li><a href="#s8">기기 안 저장소(localStorage)</a></li>
+      <li><a href="#s9">위치정보 이용 안내</a></li>
+      <li><a href="#s10">만 14세 미만 아동</a></li>
+      <li><a href="#s11">정보주체의 권리와 행사 방법</a></li>
+      <li><a href="#s12">안전성 확보 조치</a></li>
+      <li><a href="#s13">앱 접근권한 안내</a></li>
+      <li><a href="#s14">시설 정보의 출처와 비제휴 안내</a></li>
+      <li><a href="#s15">권익침해 구제 방법</a></li>
+      <li><a href="#s16">방침의 변경</a></li>
+      <li><a href="#s17">문의처</a></li>
+    </ol>
+  </nav>
+
+  <section id="s1">
+    <h2><span class="n">01</span>총칙 및 운영자</h2>
+    <p>운영자 신정연(이하 “운영자”)은 「개인정보 보호법」 제30조에 따라 「아기쉼터」(이하 “앱”)의 개인정보 처리방침을 수립·공개합니다.</p>
+    <table>
+      <tr><th>운영자</th><td>신정연(개인 개발자)</td></tr>
+      <tr><th>서비스명</th><td>아기쉼터 (Android 앱)</td></tr>
+      <tr><th>문의</th><td><a href="mailto:sjy6393@gmail.com">sjy6393@gmail.com</a></td></tr>
+    </table>
+    <p>앱은 회원가입·로그인 기능이 없고, 운영자가 직접 운영하는 서버가 없습니다. 운영자는 앱이 자동으로 보내는 이용자 정보를 받지 않습니다. 다만 3항에 적은 광고 SDK의 자동 처리와, 이용자가 스스로 보내는 문의·제보 메일은 별도로 안내합니다.</p>
+  </section>
+
+  <section id="s2">
+    <h2><span class="n">02</span>처리 목적</h2>
+    <ul>
+      <li><b>주변 시설 찾기</b> — 이용자가 ‘내 위치’를 눌렀을 때, 현재 위치에서 가까운 수유실·기저귀 갈이대까지의 거리를 계산해 보여 주기 위해</li>
+      <li><b>이용 기록 유지</b> — 즐겨찾기, 외출 준비 체크리스트, 후기·제보, 마지막 기준 위치 등을 기기 안에 보관해 다음에 열었을 때 그대로 보여 주기 위해</li>
+      <li><b>문의·제보 처리</b> — 이용자가 이메일로 보낸 문의·오류 제보에 답하고 시설 정보를 바로잡기 위해</li>
+      <li><b>광고 게재</b> — 앱을 무료로 제공하기 위해 화면 하단에 광고를 표시하고, 광고 게재·빈도 제한·성과 측정·부정 클릭 방지를 위해</li>
+    </ul>
+    <p>운영자는 위 목적 이외로 정보를 이용하지 않습니다. 광고 SDK가 수집하는 정보의 이용은 Google의 정책을 따릅니다.</p>
+  </section>
+
+  <section id="s3">
+    <h2><span class="n">03</span>처리하는 정보의 항목과 방법</h2>
+    <h3>① 운영자가 직접 받는 정보</h3>
+    <p>앱은 자동으로 수집하는 정보가 없습니다. 운영자가 받는 것은 <b>이용자가 스스로 이메일로 보낸 문의·제보</b>뿐입니다.</p>
+    <table>
+      <tr><th>항목</th><td>이메일 주소, 보낸 사람이 적은 이름(선택), 문의·제보 내용</td></tr>
+      <tr><th>목적</th><td>문의 답변, 시설 정보 수정</td></tr>
+      <tr><th>보유</th><td>처리 완료 후 3개월 이내 삭제</td></tr>
+    </table>
+    <p class="fine">이메일을 보내지 않으면 운영자는 이용자를 알 수 있는 정보를 하나도 받지 않습니다.</p>
+
+    <h3>② 기기 안에만 저장되는 정보(운영자에게 전송되지 않음)</h3>
+    <table>
+      <tr><th>항목</th><th>내용</th><th>저장 위치</th></tr>
+      <tr><td>즐겨찾기</td><td>이용자가 저장한 시설 이름·식별번호</td><td>기기 내 저장소</td></tr>
+      <tr><td>체크리스트</td><td>외출 준비 항목의 체크 상태</td><td>기기 내 저장소</td></tr>
+      <tr><td>후기·제보</td><td>이용자가 앱 안에서 적은 시설 후기, 새 장소 제보 내용</td><td>기기 내 저장소</td></tr>
+      <tr><td>기준 위치</td><td>‘내 위치’로 받은 마지막 좌표, 또는 이용자가 고른 예시 위치. 거리 계산을 다시 할 때 재사용</td><td>기기 내 저장소</td></tr>
+      <tr><td>화면 설정</td><td>마지막으로 본 목록/지도 등</td><td>기기 내 저장소</td></tr>
+    </table>
+    <p class="fine">앱은 기기 백업 기능을 사용하지 않도록 설정되어 있어 이 값이 Google 계정으로 자동 백업되지 않습니다. 다만 기기의 백업 설정을 이용자가 직접 바꾼 경우에는 기기 운영체제의 정책을 따릅니다.</p>
+
+    <h3>③ 광고 서비스(Google AdMob)가 처리하는 정보</h3>
+    <p>앱은 무료 제공을 위해 Google의 모바일 광고 SDK(AdMob)를 사용합니다. 이 SDK는 앱 사용 중 <b>이용자 기기에서 Google LLC가 직접</b> 다음 정보를 수집할 수 있습니다.</p>
+    <ul>
+      <li>광고 ID(Android 광고 ID), 앱 세트 ID</li>
+      <li>IP 주소(대략적인 위치 추정에 사용될 수 있음)</li>
+      <li>앱 상호작용 정보(광고 노출·클릭 등 앱 사용 기록)</li>
+      <li>진단 정보(앱·SDK 성능, 오류 관련 정보)</li>
+    </ul>
+    <p>운영자는 이 정보를 전달받거나 열람할 수 없고, AdMob 계정에서도 개인을 식별하지 않는 집계 통계만 확인합니다. 다만 광고 게재를 위해 앱이 이 수집을 허용하므로 아래와 같이 알려 드립니다.</p>
+    <p>자세한 내용은 Google의 <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">파트너 사이트 정책</a>에서 확인하실 수 있습니다.</p>
+    <div class="box good"><b>앱은 광고 요청에 위치 좌표를 넣지 않습니다.</b> ‘내 위치’로 받은 좌표는 기기 안 거리 계산에만 쓰고, 광고 SDK로 넘기지 않습니다. 다만 광고 사업자가 IP 주소로 대략적인 위치를 추정할 수 있습니다.</div>
+  </section>
+
+  <section id="s4">
+    <h2><span class="n">04</span>보유 기간과 파기 절차·방법</h2>
+    <ul>
+      <li><b>기기 안 정보</b> — 이용자가 삭제할 때까지 기기에 보관됩니다. ① 앱 ‘내 기록’ 화면에서 항목별 삭제, ② Android 설정 &gt; 앱 &gt; 아기쉼터 &gt; 저장공간 &gt; 데이터 삭제, ③ 앱 삭제 중 하나로 즉시 파기됩니다.</li>
+      <li><b>기준 위치</b> — ‘내 위치’를 다시 누르거나 앱 데이터를 삭제하면 새 값으로 바뀌거나 지워집니다.</li>
+      <li><b>문의·제보 메일</b> — 처리 완료 후 3개월 이내 삭제합니다. 이용자가 삭제를 요청하면 지체 없이 삭제합니다.</li>
+      <li><b>광고 SDK가 처리하는 정보</b> — 운영자가 보관하지 않으며, 보유 기간은 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">Google의 정책</a>을 따릅니다.</li>
+    </ul>
+  </section>
+
+  <section id="s5">
+    <h2><span class="n">05</span>제3자 제공 및 처리위탁</h2>
+    <p>운영자는 이용자의 개인정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다. 다만 광고 게재를 위해 아래 사업자가 앱을 통해 이용자 기기에서 직접 정보를 수집합니다.</p>
+    <table>
+      <tr><th>사업자</th><th>목적</th><th>항목</th></tr>
+      <tr><td>Google LLC (AdMob)</td><td>광고 게재, 광고 성과 측정, 부정 클릭·사기 방지</td><td>광고 ID·앱 세트 ID, IP 주소, 앱 상호작용, 진단 정보</td></tr>
+    </table>
+    <p class="fine">길안내는 이용자가 ‘길 안내’를 눌렀을 때 네이버 지도 또는 카카오맵으로 이동하는 방식입니다. 이때 <b>시설 이름·주소(카카오맵은 시설 좌표까지)</b>가 검색어·목적지로 넘어가며, <b>이용자의 현재 위치는 넘어가지 않습니다</b>. 이동한 뒤의 정보 처리는 해당 서비스의 방침을 따릅니다.</p>
+  </section>
+
+  <section id="s6">
+    <h2><span class="n">06</span>광고 SDK 정보의 처리 국가</h2>
+    <p>광고 SDK는 이용자가 앱을 사용할 때 Google LLC가 이용자 기기에서 직접 정보를 수집합니다. 운영자가 이 정보를 국외로 이전하거나 Google에 제공·위탁하는 것이 아니며, 운영자는 이 정보를 받지 않습니다. 다만 Google은 아래와 같이 해외에서 이 정보를 처리할 수 있어 안내합니다.</p>
+    <table>
+      <tr><th>처리하는 자</th><td>Google LLC (문의: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noreferrer">AdMob 고객센터</a>)</td></tr>
+      <tr><th>국가</th><td>미국 등 Google이 데이터센터를 운영하는 국가</td></tr>
+      <tr><th>항목</th><td>광고 ID·앱 세트 ID, IP 주소, 앱 상호작용, 진단 정보</td></tr>
+      <tr><th>시기·방법</th><td>앱 사용 중 광고를 요청할 때 네트워크로 자동 전송</td></tr>
+      <tr><th>목적·보유 기간</th><td>광고 게재·성과 측정·부정 클릭 방지 / Google 정책에 따름</td></tr>
+      <tr><th>거부 방법과 효과</th><td>기기 설정에서 광고 ID 삭제·재설정 또는 맞춤 광고 해제. 이 경우에도 시설 찾기 기능은 그대로 이용할 수 있습니다.</td></tr>
+    </table>
+    <p class="fine">이 구조와 국내법상 의무에 대한 확정적 해석은 운영자도 단정할 수 없어, 게시 전 한국인터넷진흥원 개인정보 상담(국번 없이 118)에 문의해 안내를 받을 예정입니다.</p>
+  </section>
+
+  <section id="s7">
+    <h2><span class="n">07</span>광고(행태정보)와 맞춤형 광고 거부</h2>
+    <p>앱은 화면 하단에 광고를 표시할 수 있으며, 광고 사업자는 이용자의 앱 사용 정보를 바탕으로 관심사에 맞는 광고를 보여 줄 수 있습니다. 수집 항목·목적·보유 기간은 3항·6항과 같습니다.</p>
+    <h3>맞춤 광고를 끄는 방법</h3>
+    <ol>
+      <li>기기 설정의 광고(광고 ID) 메뉴로 이동 — 경로는 기기·Android 버전에 따라 다를 수 있습니다(예: 설정 &gt; Google &gt; 광고).</li>
+      <li>‘광고 ID 삭제’ 또는 ‘광고 ID 재설정’ 선택</li>
+      <li>‘맞춤 광고’ 사용 중지</li>
+    </ol>
+    <p class="fine">이 설정은 기기 전체에 적용되며, 앱별로 따로 끌 수는 없습니다. 맞춤 광고를 끄면 같은 수의 광고가 무작위 주제로 표시됩니다.</p>
+  </section>
+
+  <section id="s8">
+    <h2><span class="n">08</span>기기 안 저장소(localStorage)</h2>
+    <p>앱은 쿠키와 비슷한 기기 내 저장소(localStorage, sessionStorage)를 사용해 즐겨찾기·체크리스트·후기·기준 위치·설정을 보관합니다. 이 값은 기기 안에만 있으며 운영자에게 전송되지 않고, 운영자가 열람할 수 없습니다.</p>
+  </section>
+
+  <section id="s9">
+    <h2><span class="n">09</span>위치정보 이용 안내</h2>
+    <ul>
+      <li>위치 권한은 이용자가 ‘내 위치’ 버튼을 눌렀을 때만 요청합니다. 앱을 켜자마자 자동으로 위치를 가져오지 않습니다.</li>
+      <li>받은 좌표는 기기 안에서 거리 계산에만 사용하며, 백그라운드에서 위치를 수집하지 않습니다.</li>
+      <li>마지막으로 사용한 기준 위치는 다음에 열었을 때 거리 계산에 다시 쓰기 위해 기기 안에 저장됩니다(3항 ②).</li>
+      <li>위치 권한을 허용하지 않아도 시·도/시·군·구 선택과 검색으로 시설을 찾을 수 있습니다.</li>
+      <li>권한은 Android 설정 &gt; 앱 &gt; 아기쉼터 &gt; 권한에서 언제든 철회할 수 있습니다.</li>
+    </ul>
+    <p>앱은 이용자의 위치정보를 서버에 저장하거나 제3자에게 제공하지 않습니다.</p>
+  </section>
+
+  <section id="s10">
+    <h2><span class="n">10</span>만 14세 미만 아동</h2>
+    <p>앱은 영유아와 외출하는 보호자(성인)를 대상으로 하는 정보 안내 앱이며, 만 14세 미만 아동을 대상으로 설계·홍보하지 않습니다. 앱은 이용자의 나이를 확인하지 않으며, 아동의 개인정보를 별도로 수집하지 않습니다.</p>
+  </section>
+
+  <section id="s11">
+    <h2><span class="n">11</span>정보주체의 권리와 행사 방법</h2>
+    <p>이용자는 언제든지 자신의 정보에 대해 열람·정정·삭제·처리정지를 요구할 수 있습니다. 운영자가 보관하는 정보는 문의·제보 메일뿐이므로, 그 밖의 기기 안 정보는 다음 방법으로 직접 처리하실 수 있습니다.</p>
+    <ul>
+      <li>기록 삭제: 앱 ‘내 기록’ 화면에서 후기·제보·즐겨찾기 개별 삭제</li>
+      <li>전체 삭제: Android 설정 &gt; 앱 &gt; 아기쉼터 &gt; 저장공간 &gt; 데이터 삭제, 또는 앱 삭제</li>
+      <li>광고 관련: 7항의 광고 설정</li>
+    </ul>
+    <p>열람 청구의 접수·처리 부서는 아래와 같습니다.</p>
+    <table>
+      <tr><th>접수·처리 부서</th><td>아기쉼터 개인정보 보호책임자 (신정연)</td></tr>
+      <tr><th>연락처</th><td><a href="mailto:sjy6393@gmail.com">sjy6393@gmail.com</a></td></tr>
+    </table>
+  </section>
+
+  <section id="s12">
+    <h2><span class="n">12</span>안전성 확보 조치</h2>
+    <ul>
+      <li>운영자는 이용자의 개인정보를 서버에 저장하지 않아 유출 위험을 최소화합니다.</li>
+      <li>광고 SDK의 통신은 암호화된 연결(TLS)로 이루어집니다.</li>
+      <li>앱 화면은 인터넷에서 파일·폰트·지도를 불러오지 않고, 시설 데이터와 화면 요소를 앱 안에 포함해 표시합니다. 이용자가 ‘길 안내’를 눌러 지도 앱으로 이동할 때만 외부로 나갑니다.</li>
+      <li>기기 백업 기능(Android Auto Backup)을 사용하지 않도록 설정했습니다.</li>
+    </ul>
+  </section>
+
+  <section id="s13">
+    <h2><span class="n">13</span>앱 접근권한 안내</h2>
+    <table>
+      <tr><th>권한</th><th>구분</th><th>이유</th></tr>
+      <tr><td>위치(대략·정확)</td><td>선택</td><td>‘내 위치’를 눌렀을 때 가까운 시설까지의 거리 계산. 허용하지 않아도 앱을 쓸 수 있습니다.</td></tr>
+      <tr><td>인터넷</td><td>필수</td><td>광고 표시. 앱의 시설 정보는 인터넷 없이도 보입니다.</td></tr>
+      <tr><td>광고 ID</td><td>필수</td><td>광고 게재·빈도 제한(Android 13 이상).</td></tr>
+    </table>
+    <p class="fine">현재 위치 권한은 사용 중에만 쓰는 ‘앱 사용 중 허용’이며, 백그라운드 위치 권한은 요청하지 않습니다.</p>
+  </section>
+
+  <section id="s14">
+    <h2><span class="n">14</span>시설 정보의 출처와 비제휴 안내</h2>
+    <p>앱의 시설 정보는 ① 공공데이터포털(data.go.kr)에서 제공하는 공공데이터와 ② <b>인구보건복지협회 「수유정보 알리미」 Open API</b>(2026년 12월 8일 사전승낙)를 가공·통합한 것입니다. 앱은 <b>비공식 앱</b>이며, 자료를 제공한 기관과 제휴·후원 관계가 없고 정부 기관·협회를 대표하지 않습니다.</p>
+    <p>수유정보 알리미 자료는 승낙 조건에 따라 <b>화면마다 출처를 표시</b>하고(<b>“자료: 인구보건복지협회 수유정보 알리미”</b>), 시설 정보는 <b>주 1회</b> 갱신합니다. API는 하루 3,000건 이내로만 호출하며, 원본 데이터의 값은 바꾸지 않고 그대로 보여 주되 거리 계산·정렬·중복 확인에만 가공합니다. 원본 데이터베이스나 별도 파일로 재판매·재배포하지 않고, 앱 안에서만 사용합니다.</p>
+    <p>앱이 보여 주는 시설은 수유실·유아휴식 공간 약 4,700곳과 기저귀 갈이대가 있는 화장실 약 9,500곳입니다(2026년 12월 8일 기준).</p>
+    <p>데이터셋별 출처·기준일·이용조건은 앱 안의 <b>‘데이터 출처’</b> 화면에서 확인하실 수 있습니다. 시설 정보는 갱신 시점과 현장 사정에 따라 실제와 다를 수 있으니 방문 전에 확인해 주시고, 잘못된 정보는 앱의 ‘제보’ 또는 아래 이메일로 알려 주세요.</p>
+  </section>
+
+  <section id="s15">
+    <h2><span class="n">15</span>권익침해 구제 방법</h2>
+    <p>개인정보 침해에 대한 상담이나 구제가 필요하시면 아래 기관에 문의하실 수 있습니다.</p>
+    <ul>
+      <li>개인정보침해 신고센터 — 국번 없이 118, <a href="https://privacy.kisa.or.kr" target="_blank" rel="noreferrer">privacy.kisa.or.kr</a></li>
+      <li>개인정보 분쟁조정위원회 — 1833-6972, <a href="https://www.kopico.go.kr" target="_blank" rel="noreferrer">www.kopico.go.kr</a></li>
+      <li>대검찰청 사이버수사과 — 국번 없이 1301</li>
+      <li>경찰청 사이버수사국 — 국번 없이 182</li>
+    </ul>
+  </section>
+
+  <section id="s16">
+    <h2><span class="n">16</span>방침의 변경</h2>
+    <p>이 방침은 2026년 12월 8일부터 적용됩니다. 내용이 추가·삭제·수정될 때에는 시행 7일 전에 앱 공지 화면과 이 페이지에 게시합니다. 이용자에게 불리한 변경은 30일 전에 알립니다.</p>
+    <div class="box">
+      <b>변경 이력</b>
+      <ul style="margin-bottom:0">
+        <li>2026-12-06 — 최초 제정(광고 SDK 처리 항목·처리 국가, 기기 내 저장 항목, 위치정보, 공공데이터 비제휴 고지 포함)</li>
+        <li>2026-12-08 — 14항에 인구보건복지협회 「수유정보 알리미」 Open API 사용·출처 표시·갱신 주기 안내 추가</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="s17">
+    <h2><span class="n">17</span>문의처</h2>
+    <table>
+      <tr><th>개인정보 보호책임자</th><td>신정연 (개인 개발자)</td></tr>
+      <tr><th>이메일</th><td><a href="mailto:sjy6393@gmail.com">sjy6393@gmail.com</a></td></tr>
+      <tr><th>처리 기간</th><td>접수 후 7일 이내 회신</td></tr>
+    </table>
+  </section>
+
+  <footer>
+    <p>이 방침은 Google Play 스토어 등록 정보의 ‘개인정보처리방침’ 주소와 앱 안에서 확인하실 수 있습니다.</p>
+    <p>아기쉼터 · 개인 개발자 신정연 · 시행일 2026-12-08</p>
+  </footer>
+</div>
+
+<button class="print" type="button" onclick="window.print()" aria-label="인쇄">인쇄</button>
+</body>
+</html>
